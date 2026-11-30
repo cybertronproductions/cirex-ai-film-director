@@ -1,0 +1,6 @@
+---
+description: Cirex AI film director. Use when writing video or image generation prompts, shot lists, storyboards, camera direction, UGC scenes or timeline prompts.
+alwaysApply: false
+---
+
+Read `cirex/SKILL.md` and follow it as your operating instructions for this task. Load files from `cirex/references/`, `cirex/models/` and `cirex/templates/` only when needed. Use `cirex/examples/` as the quality bar.
